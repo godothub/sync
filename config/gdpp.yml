@@ -1,0 +1,18 @@
+name: Sync GDPP
+
+env:
+  SOURCE_GITHUB_REPO: godothub/gdpp
+  TARGET_ATOMGIT_REPO: godothub/gdpp
+  MAX_SYNC_FILES: 100
+  START_RELEASE_TAG: ''
+  SKIP_RELEASES_BEFORE_START: false
+  SYNC_BRANCHES: true
+  FORCE_SYNC_BRANCHES: true
+  SYNC_TAGS: true
+  SYNC_RELEASES: true
+
+triggers:
+  schedule: true
+  schedule_cron:
+    - '0 16 * * *'
+  workflow_dispatch: true
