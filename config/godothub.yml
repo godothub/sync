@@ -1,0 +1,19 @@
+name: Sync GodotHub
+
+env:
+  SOURCE_GITHUB_REPO: godothub/godothub
+  TARGET_ATOMGIT_REPO: godothub/godothub
+  MAX_SYNC_FILES: 100
+  START_RELEASE_TAG: ''
+  SKIP_RELEASES_BEFORE_START: false
+  SYNC_BRANCHES: true
+  FORCE_SYNC_BRANCHES: false
+  SYNC_TAGS: true
+  FORCE_SYNC_TAGS: true
+  SYNC_RELEASES: true
+
+triggers:
+  schedule: true
+  schedule_cron:
+    - '0 16 * * *'
+  workflow_dispatch: true
