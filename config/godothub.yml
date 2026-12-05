@@ -6,10 +6,9 @@ env:
   MAX_SYNC_FILES: 100
   START_RELEASE_TAG: ''
   SKIP_RELEASES_BEFORE_START: false
-  SYNC_BRANCHES: true
-  FORCE_SYNC_BRANCHES: false
-  SYNC_TAGS: true
-  FORCE_SYNC_TAGS: true
+  # AtomGit's pull mirror copies the branches and tags.
+  SYNC_BRANCHES: false
+  SYNC_TAGS: false
   SYNC_RELEASES: true
 
 triggers:
